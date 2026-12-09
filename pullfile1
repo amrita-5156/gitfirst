@@ -1,3 +1,7 @@
+git pull for changes file
+steps
+will pull file
+commit changes
+got to bash
+git pull
 
-name = input("What is your name? ")
-print(f"Hello, {name}! Welcome to Python.")
