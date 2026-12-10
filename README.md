@@ -7,4 +7,4 @@ ls - list of files
 git status - checks on staging area files
 git commit -m "first commit"- confirms files to be pushed
 git remote add origin (repository link)- comments 
-git push - push the files 
+git push - push the files to repository check file on repository
